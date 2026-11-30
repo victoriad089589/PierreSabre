@@ -33,8 +33,17 @@ public class Humain {
 	}
 	
 	public void acheter(String bien, int prix) {
-		
+		parler("J'ai " + getArgent() + "en poche. "
+				+ "Je vais pouvoir m'offrir un boisson à" + prix + " sous.");
 	}
 	
+	public void gagnerArgent(int prix) {
+		argent+=prix;
+	}
+	
+	public void perdreArgent(int prix) {
+		argent-=prix;
+		
+	}
 
 }
