@@ -49,10 +49,4 @@ public class Humain {
 
 }
 
-public class Commercant extends Humain{
-	public int seFaireExtorquer(int argentPerdu) {
-		
-		return argentPerdu;
-	}
-}
 
